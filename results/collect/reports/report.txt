@@ -1,0 +1,57 @@
+COLLECT REPORT
+
+Result servers: 52
+TCP-only candidates: 600
+RU IP with no TCP from runner: 170
+Pool links: 55342
+
+Statistics:
+candidate_north_america_dropped_by_25pct_cap: 0
+candidates_ru_ip_notcp: 170
+candidates_tcp_only: 600
+dns_failed_or_non_global: 65
+dns_ok: 1784
+final: 52
+final_country_distribution: {'AT': 2, 'CA': 3, 'DE': 13, 'FI': 2, 'FR': 6, 'GB': 2, 'KR': 2, 'LT': 2, 'NL': 15, 'RU': 1, 'US': 4}
+final_us_ca_plus_unknown_share: 0.1346
+final_us_ca_share: 0.1346
+github_code_files_seen: 1127
+github_code_search_errors: 4
+github_code_search_requests: 16
+github_repos_discovered: 120
+github_repos_seen: 200
+links_from_files: 72666
+links_rejected_or_non_whitelist: 52278
+links_total_before_dedup: 91136
+north_america_dropped_by_25pct_cap: 0
+north_america_quota_includes_unknown_geo: True
+pool_links: 55342
+pool_links_saved: 55342
+result_country_distribution: {'NL': 15, 'FR': 6, 'AT': 2, 'KR': 2, 'FI': 2, 'RU': 1, 'GB': 2, 'DE': 13, 'LT': 2, 'US': 4, 'CA': 3}
+singbox_available: False
+singbox_dedup_dropped_same_endpoint: 0
+singbox_ok: 0
+singbox_skipped_unsupported_transport: 0
+singbox_verified_in_final: 0
+source_files_downloaded: 995
+source_urls_to_download: 1000
+speed_probe_limit_per_core: 300
+tcp_no_answer_from_runner: 480
+tcp_ok: 1304
+tcp_pings_saved_by_dedupe: 780
+tcp_recovered_on_retry: 2
+tcp_unique_endpoints: 1004
+telegram_channels: 42
+telegram_links: 18470
+tier_distribution: {'3': 854, '1': 899, '2': 96}
+transport_distribution: {'grpc': 242, 'xhttp': 175, 'tcp': 1428, 'tcp#3🔥@oneclickvpnkeys': 1, 'tcp#3🔥@oneclickvpnkeysvless://607801ac-dbdd-4938-a167-129015d9978e@91.192.81.214:443?encryption=none': 1, 'tcp#🎡85@oneclickvpnkeys': 1, 'grpc#2🎗️@oneclickvpnkeys': 1}
+unique_reality_whitelist_candidates: 1849
+unique_source_urls: 1000
+unknown_geo_in_final: 0
+verified_by_both_in_final: 0
+verified_dropped_per_ip: 7
+xray_available: True
+xray_dedup_dropped_same_endpoint: 416
+xray_ok: 59
+xray_skipped_unsupported_transport: 6
+xray_verified_in_final: 52
