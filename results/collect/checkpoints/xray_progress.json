@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "fingerprint": "141a522e8c0bfcc81e766a842a04a97251b73d16eda22d914a7b32142474c2dd",
-  "created_utc": "2026-12-19T04:47:07.579558+00:00",
+  "fingerprint": "dac7f4fd448e1c4875e133d4aa3b365df0bf76eb48bbfcfce51c31242c07ddb3",
+  "created_utc": "2026-12-19T11:36:20.550607+00:00",
   "core": "xray",
-  "completed": 908,
-  "total": 908,
-  "passed": 61
+  "completed": 881,
+  "total": 881,
+  "passed": 56
 }
